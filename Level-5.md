@@ -13,5 +13,6 @@ in client A Routes box we have to set:
      at the right box : the same IP of interface R1  (3º rule)
 in client B routes box we just have to put the same IP of interface R2 since default it is already in the left box.
 Besides that we follow the rules learned at the previous levels to allow the communication between A1 --> R1 and B1 --> R2
+![image](https://user-images.githubusercontent.com/62228465/171075884-c5dfc70f-05af-4767-8ab7-7c02e1df8860.png)
 
 
