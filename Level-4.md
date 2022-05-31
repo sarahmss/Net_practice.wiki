@@ -7,6 +7,7 @@ in this problem
 why?
 (all with the same subnet mask(doesn't work))
 (all in the same IP range (work)) 
+Porque independe da mascara de rede????
 
 ### Problem
 ![image](https://user-images.githubusercontent.com/62228465/169920887-9c344a48-2c79-4c57-9abe-edc8ecc4c18d.png)
