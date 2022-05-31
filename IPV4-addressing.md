@@ -1,21 +1,62 @@
+# Ip addressing
 
+### 1. Classes
 The IP address can be divided into five classes
 
 ![image](https://user-images.githubusercontent.com/62228465/168685608-3568b209-3eb3-45c1-bd7b-5e8f95c2e00c.png)
 
 in turn, each class can be divided in:
-* netid (Unique number) 
+* netid (Unique number): determines the net of a group of addresses, everybody at the same net has to be with the same netid and can communicate
 * hostid (Assigned to each host, uniquely identifies the machine)
+
+ > routers only communicate with devices in different net, otherwise we have a overlap
 
 ![image](https://user-images.githubusercontent.com/62228465/168685740-1f66bf76-af64-47cd-b84d-f4c6e99ee8d9.png)
 
+1. Class A: feel nets but a lot of hosts (big nets)
+2. Class B: 
+3. Class C: feel hosts but a lot of nets (small and local nets )
+
+### 2. Restricted or Private and Reserved IPS
+
+| Types of transmission |  Definition  |
+| -------------------   | ------------------- |
+|  Unicast              |  Transmission to a unique host |
+|  Multicast            | Transmission to multiple hosts |
+|  Broadcast            |  Transmission to everybody at the same network (scream) |
+|  Anycast              | Transmission to not a specif host but for the closest host |
+
+|  Restricted or Private IPS (RFC 1918) |  (only available at intern networks) |
+| -------------------        | ------------------- |
+|  10.0.0.0/8                |                     |
+|  172.16.0.0/12             |                     |
+|  192.168.0.0/16            |                     |
+
+>  /8  /12  /16 : determines how many computers fit on the net
+
+|  Reserverd IPs          |                      |
+| -------------------     | -------------------  |
+|  127.0.0.0/8            |  loopback/localhost  |
+|  169.254.0.0/16         |  apipa (automatic Ip configured when routers and network are not available)|
+|  0.0.0.0                | Initialization IP|
+|  255.255.255.255        | General broadcast |
+
+
+# Subnet mask
+
 Towards the subnet mask, we can distinguish which part is a network and which is a host. Here we compare the subnet mask with the IP address bit to bit, from left to right where 1 represents the network and 0 represents the host.
 in synthesis subnet mask just tells the computer where to look for these portions in a given IP address.
+
+> 255-254-252-248-240-224-192-128-0
 
 ![image](https://user-images.githubusercontent.com/62228465/168928904-090fc5d6-4e0b-429a-bb2d-408242e18eca.png)
 
 ![image](https://user-images.githubusercontent.com/62228465/168686291-bfc7ea3e-d76c-408f-828e-b990be0bb1e2.png)
 ![image](https://user-images.githubusercontent.com/62228465/168929171-277040d5-929f-4248-a6fc-feffd88a07b3.png)
+
+CIDR mask: Classless inter-domain routing
+![image](https://user-images.githubusercontent.com/62228465/171234493-b4846b04-541b-455e-803d-9cf366e1f208.png)
+
 
 https://www.youtube.com/watch?v=eHV1aOnu7oM
 
