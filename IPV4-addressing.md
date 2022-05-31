@@ -57,6 +57,20 @@ in synthesis subnet mask just tells the computer where to look for these portion
 CIDR mask: Classless inter-domain routing
 ![image](https://user-images.githubusercontent.com/62228465/171234493-b4846b04-541b-455e-803d-9cf366e1f208.png)
 
+|  Ip groups         |                     | 
+| -------------------| ------------------- |
+|  net               |  first addresses (smallest possible number)|
+|  hosts             |  range addresses    |
+|  broadcast         |  last address    (biggest possible number) |
+
+![image](https://user-images.githubusercontent.com/62228465/171235597-2099e8a6-6cdf-4761-b9e8-7cbbfa5f3f2d.png)
+
+
+| Class   |  Net         |   Host                     |      Broadcast      | 
+| ------- | ------------ | --------------------       | ------------------- |
+| A       | 10.0.0.0     |[10.0.0.1 - 10.255.255.254] |  10.255.255.255     |
+| B       | 172.16.0.0   |[172.16.0.1 - 172.16.255.254]| 172.16.255.255     |
+| C       | 192.168.10.0 |[192.168.10.1 - 192.168.10.254]|192.168.10.255| 
 
 https://www.youtube.com/watch?v=eHV1aOnu7oM
 
