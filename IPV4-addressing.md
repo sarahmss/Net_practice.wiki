@@ -49,13 +49,24 @@ in synthesis subnet mask just tells the computer where to look for these portion
 
 > 255-254-252-248-240-224-192-128-0
 
-![image](https://user-images.githubusercontent.com/62228465/168928904-090fc5d6-4e0b-429a-bb2d-408242e18eca.png)
+`255.255.255.0` here network portion is defined as the 3 first octets and host portion as the last octet.
 
-![image](https://user-images.githubusercontent.com/62228465/168686291-bfc7ea3e-d76c-408f-828e-b990be0bb1e2.png)
-![image](https://user-images.githubusercontent.com/62228465/168929171-277040d5-929f-4248-a6fc-feffd88a07b3.png)
+| Class   |  Binary mask                       | Decimal mask         |  CIDR | 
+| ------- | ---------------------------------- | -------------------- | ------|
+| A       |11111111.00000000.00000000.00000000 | 255.0.0.0            |   /8  |
+| B       |11111111.11111111.00000000.00000000 | 255.255.0.0          |   /16 |
+| C       |11111111.11111111.11111111.00000000 | 255.255.255.0        |   /24 | 
+
+Example: `192.168.123.132 /24` 
+
+* Ip address      : `192.168.123.132 == 11000000.10101000.01111011.10000100`
+* subnet mask     : `/24 == 255.255.255.0 == 11111111.11111111.11111111.00000000`
+* Network address : `192.168.123.0 == 11000000.10101000.01111011.0000000`
+* Host address    : `000.000.000.132 == 00000000.00000000.00000000.10000100`
 
 CIDR mask: Classless inter-domain routing
-![image](https://user-images.githubusercontent.com/62228465/171234493-b4846b04-541b-455e-803d-9cf366e1f208.png)
+
+`/25 == 255.255.255.128 == 11111111.11111111.11111111.10000000` 25 means tha number 1 apear 25 conseecutive times.
 
 |  Ip groups         |                     | 
 | -------------------| ------------------- |
