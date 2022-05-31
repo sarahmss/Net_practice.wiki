@@ -42,7 +42,7 @@ in turn, each class can be divided in:
 |  255.255.255.255        | General broadcast |
 
 
-# Subnet mask
+### 3. Subnet mask
 
 Towards the subnet mask, we can distinguish which part is a network and which is a host. Here we compare the subnet mask with the IP address bit to bit, from left to right where 1 represents the network and 0 represents the host.
 in synthesis subnet mask just tells the computer where to look for these portions in a given IP address.
