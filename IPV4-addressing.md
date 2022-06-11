@@ -1,4 +1,6 @@
 # Ip addressing
+![image](https://user-images.githubusercontent.com/62228465/173165556-12281719-75bf-4424-828c-a5623428d0bf.png)
+
 
 ### 1. Classes
 The IP address can be divided into five classes
